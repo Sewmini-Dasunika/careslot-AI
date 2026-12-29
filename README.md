@@ -57,3 +57,23 @@ The smoke script creates and cancels sample data and writes screenshots. Do not 
 - SUBMISSION_DRAFT.md — draft answers to review and complete before submission
 
 This initial implementation was generated with AI assistance. Review the code, run it locally and confirm the behavior yourself before submitting or discussing it in an interview.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.webp)
+
+### Appointment Management
+![Appointments](docs/screenshots/appointments.webp)
+
+### Weekly Calendar
+![Calendar](docs/screenshots/calendar.webp)
+
+### Doctor Directory
+![Doctors](docs/screenshots/doctors.webp)
+
+### Booking Assistant
+![Booking Assistant](docs/screenshots/booking-assistant.webp)
+
+### Automated Testing
+![Test Results](docs/screenshots/test-results.png)
